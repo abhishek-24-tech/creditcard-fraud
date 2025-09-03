@@ -1,0 +1,6 @@
+{
+  "best_model": "lr_balanced",
+  "threshold": 4.89450910707154e-10,
+  "roc_auc": NaN,
+  "pr_auc": 0.0
+}

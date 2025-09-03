@@ -1,0 +1,11 @@
+Best model: lr_balanced
+Threshold: 0.0000
+
+              precision    recall  f1-score   support
+
+           0     0.0000    0.0000    0.0000     100.0
+           1     0.0000    0.0000    0.0000       0.0
+
+    accuracy                         0.0000     100.0
+   macro avg     0.0000    0.0000    0.0000     100.0
+weighted avg     0.0000    0.0000    0.0000     100.0
